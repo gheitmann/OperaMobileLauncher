@@ -1,0 +1,557 @@
+{
+  "name": "Opera Mobile Launcher",
+  "id": "5894e835-41fc-4fbe-887e-87ac4740273b",
+  "version": [
+    0,
+    4,
+    0,
+    999
+  ],
+  "author": "Dragy; 1.39 port by gheitmann",
+  "homepage": "https://github.com/gheitmann/OperaMobileLauncher",
+  "forum_page": "https://forum.team-mediaportal.com/threads/opera-mobile-launcher.105785/",
+  "description": "Opera Mobile Launcher (bundled Opera Mobile Emulator) for MediaPortal 1.39",
+  "release_date": "2026-12-21T00:00:00",
+  "files": [
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{f8473215-d188-4f04-a914-1a6f3e094b6f}-OperaMobileLauncher.xml",
+      "dest": "%Config%\\skin\\StreamedMP\\OperaMobileLauncher.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{b4cdca54-aa81-4ae7-aade-f1f606b25289}-crashreporter.exe",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\crashreporter.exe"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{2374a4c3-ca96-4545-8380-a44c35cb9eb5}-crc.bin",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\crc.bin"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{227b3e22-a9fb-4929-a66e-e56f76e43f2d}-opera.dll",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera.dll"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{4943fa43-b593-4939-af98-e5abd29387be}-OperaMobileEmu.exe",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\OperaMobileEmu.exe"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{caed7a84-ffe9-4433-836f-93ec5d4789da}-QtCore4.dll",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\QtCore4.dll"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{547d0490-f585-4dab-bdf2-0947d6f03e48}-QtGui4.dll",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\QtGui4.dll"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{233b4b38-eafa-4812-a18b-b17ecb57c48b}-Emulator_128x128.png",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\Emulator_128x128.png"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{71175aba-851c-42ae-aa68-5736d318564b}-encoding.bin",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\encoding.bin"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{47d39cfb-9901-4410-bb3a-5f142a00ef20}-english.lng",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\english.lng"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{bd6989cf-90d2-45c5-b2c9-94f58d126453}-fr.lng",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\fr.lng"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{58ef21e2-f4e7-4344-bb20-95ba3d5c6fba}-html40_entities.dtd",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\html40_entities.dtd"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{5d2372f3-7163-4d30-bb89-12fb6989afd0}-input.ini",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\input.ini"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{ffe1bac2-bdce-4193-a231-e75e299a0591}-ja.lng",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\ja.lng"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{fe017964-e58d-449b-b6bb-327bac2e9c4a}-user.js",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\user.js"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{119a9419-efc9-4f97-a35d-984cff7b7c22}-about.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\about.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{3c020128-f281-4541-a833-2519ddec6dfe}-bookmarks.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\bookmarks.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{3853afcf-c5a5-4c84-9577-7890950951e5}-cache.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\cache.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{9b46ced8-e406-4ed3-b58c-e08ed0a3f569}-certinfo.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\certinfo.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{fcc9512f-8752-48c7-89d0-90666141a47a}-config.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\config.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{97860988-0bb7-433a-b7c7-d4bd69db140e}-contentblock.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\contentblock.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{f132eadb-f30e-4fef-a392-ea3b8203071e}-debug.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\debug.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{59fcd6b2-93ae-47d4-8883-7887cff19a44}-dir.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\dir.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{774c47aa-0297-4ad1-bf6f-16ced5bae80c}-drives.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\drives.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{f48c4126-154f-47cb-adac-71e0fe89d328}-error.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\error.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{3fec732b-bb02-4ab2-b0c6-679470409d63}-eula.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\eula.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{cd8b2748-d1e6-4c06-8a45-03588e52382a}-history.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\history.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{d1b6299d-764d-405d-8397-a40601ade683}-im.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\im.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{c6219f9c-1369-40fc-993b-8726f227794d}-image.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\image.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{a2e4129e-1707-4171-a0bd-977543c3adb7}-info.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\info.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{3d323b54-7c3b-46b5-8bc6-887634465271}-learn_more.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\learn_more.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{fc7d0bfc-a583-4146-8bbc-520c450e3297}-mathml.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\mathml.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{f2a53f03-c958-4cf6-9693-6c5b7a6ab330}-media.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\media.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{12e073b2-0294-4b6f-8921-897640f99e16}-message.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\message.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{810240c1-ceb7-48f4-8a83-11b2b29d11b6}-mime.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\mime.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{cca5249f-c707-4208-aa19-cd0abfd4e978}-opera.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\opera.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{96877496-2c71-4820-be50-b8492f297e35}-plugins.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\plugins.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{e454eb5f-c73d-4ec6-9f56-672428d8e6c8}-private.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\private.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{126db1bb-a8da-45a0-853a-ae31acf71c3f}-search.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\search.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{4d834df1-41f6-4796-b784-8c3fcc9e9188}-selftest.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\selftest.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{7129d05b-9741-48da-93ff-45ca6c2ae0f5}-small-wml.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\small-wml.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{b947c0e9-30ff-476d-87c1-d2a7eed757a4}-speeddial.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\speeddial.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{f1025847-093a-4202-9355-a3652051eab4}-warning.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\warning.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{9d101a29-eadd-4a0b-90b2-d6278e84a3c5}-webfeed.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\webfeed.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{12bf50ee-df4d-46fc-8b13-4937467e98b8}-webstorage.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\webstorage.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{06f27834-9638-434a-ac2d-32f72e0fa854}-widgets.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\widgets.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{0175bbb3-c485-4669-b984-1805ca672907}-wml.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\wml.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{fa4def5a-b507-4b51-8b80-b2856de45e87}-accessibility.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\user\\accessibility.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{2ba740ea-529e-476f-b918-5d02c8b00167}-altdebugger.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\user\\altdebugger.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{ee3dd8cd-011f-4df9-8b05-0924894f3696}-classid.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\user\\classid.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{d0b295e0-f0d1-4766-a893-a9352ca3ae0a}-contrastbw.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\user\\contrastbw.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{6bd25c7e-8804-4450-8fe3-585bfb8897a5}-contrastwb.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\user\\contrastwb.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{c647af7b-19e5-47c7-ac1d-042766026642}-disablebreaks.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\user\\disablebreaks.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{7452008d-e7ea-45b5-ad91-95e90b5d2e13}-disablefloats.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\user\\disablefloats.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{9b502771-75da-40d6-85c2-261e95cab275}-disableforms.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\user\\disableforms.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{08db549e-9065-43fb-9c6f-f7bca6619eef}-disablepositioning.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\user\\disablepositioning.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{94477d23-12aa-4ff4-8360-7336c7b39690}-disabletables.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\user\\disabletables.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{2dc605ad-2092-4bb2-ace1-8f5d3de9f549}-outline.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\user\\outline.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{74f0c84d-939a-43bc-9276-7ab679c75957}-structureblock.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\user\\structureblock.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{bc1414fb-8a19-4e0d-99d8-eef76ec9a9dc}-structureinline.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\user\\structureinline.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{f94b1ab2-6dc1-4496-a8b8-7140292d79d5}-structuretables.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\user\\structuretables.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{7d93fa70-a413-45d3-bcf2-e55e8128d914}-tablelayout.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\user\\tablelayout.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{24c03712-a90f-4c75-b47b-f1e205e3b119}-toc.css",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\user\\toc.css"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{e581b494-5c06-4a02-b48c-461fccf615f7}-bar.png",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\bar.png"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{36446446-eb5f-4697-8b05-228381bd4cf2}-bkgd-rev.png",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\bkgd-rev.png"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{b5fa5fca-0c78-482f-83c1-1a5d8004da81}-bkgd.png",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\bkgd.png"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{61c43f80-2f2b-49f1-936f-bfe99db66d1a}-bullet.png",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\bullet.png"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{40b73f57-900a-494f-a8ad-ceca96f9d604}-busy_anim.png",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\busy_anim.png"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{7f75e84a-3528-4ecc-8f91-b323f7c3aca5}-center.png",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\center.png"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{84a40b0a-c0c5-43ac-90cc-de2b337f1848}-customize.gif",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\customize.gif"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{5cc8088a-0c4e-4cba-a003-feac7ecfcef7}-darkBox.png",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\darkBox.png"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{dd504412-f58d-40ed-8cbe-271f689d270a}-defaultFavicon.png",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\defaultFavicon.png"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{fff346b5-4458-4bdd-a43c-93dc3ad2141b}-error.png",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\error.png"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{982b0a12-2bed-42d5-b8ca-d5e653611f22}-file.png",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\file.png"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{78f0a74b-dcd1-4aa6-a2e3-81104f7dbc06}-flag.png",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\flag.png"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{bcf9700a-c2cd-4f69-a3b6-da30dc476e1d}-folder.png",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\folder.png"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{710dc862-7b5d-4824-934e-fbdccb440315}-hanger.png",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\hanger.png"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{ab1675bc-5cd1-4ecf-b12f-d27542dd9827}-header-expanded.png",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\header-expanded.png"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{708093d4-5159-4bd8-9495-c4dc09d0948c}-header.png",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\header.png"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{08664502-62d4-4b2e-9aff-e67a1b04459c}-link.svg",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\link.svg"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{34037df9-5885-4cca-b836-b1e63e6f957b}-longclick.svg",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\longclick.svg"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{0ab0c783-8164-414d-80a1-160bcb847c15}-opera-icon-red.png",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\opera-icon-red.png"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{ad7f822a-cb76-4d63-b5be-b98074931974}-opera-icon-white.png",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\opera-icon-white.png"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{5e2ea93c-84c7-4ef0-a4e2-2d54aa7a3cf9}-opera.png",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\opera.png"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{19e663b3-c70c-4610-a051-7d379b77d397}-Opera_256x256.png",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\Opera_256x256.png"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{a90bfcf0-0a75-4071-9338-1b00cea3970c}-page-bot.png",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\page-bot.png"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{61b25ed8-8afb-467b-90d7-6324513e7bd9}-passwords.svg",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\passwords.svg"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{3fd8c201-39af-476a-b345-39d223b0c0ce}-red_center.png",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\red_center.png"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{0ea6c2c7-4f69-4d7d-8f95-670105ad0770}-red_left.png",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\red_left.png"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{6f0aa0ae-bc1a-421d-b3f7-ce4a8b31c647}-red_right.png",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\red_right.png"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{3489a8ae-65b4-4ca7-a6f5-0b87cc2dfe4a}-reload.gif",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\reload.gif"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{5f52fb4b-c4ce-457b-8ec8-9d55e1eac392}-root.png",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\root.png"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{aa255d06-3517-4055-9175-0999715f6387}-scroll.svg",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\scroll.svg"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{41938c6a-e350-41cf-a50f-d6b44f86498b}-search.png",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\search.png"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{d496e13f-c19a-4c25-a6ad-3bc84d82e036}-section.png",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\section.png"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{586d3398-ee11-4abb-ae47-36365f1bab3e}-smartGroup.png",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\smartGroup.png"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{ffe3351e-6311-4461-9fbc-7297c2761b81}-speeddial-close-hover.png",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\speeddial-close-hover.png"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{b629b774-f54a-4259-a4a9-572af52a85f2}-speeddial-close.png",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\speeddial-close.png"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{e2b3ff3d-82d0-493d-9740-cff41c13dfbf}-speeddial.svg",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\speeddial.svg"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{5a1c266a-6f76-44a7-b2de-61a936da3581}-tabs.svg",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\tabs.svg"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{7f791398-d3d2-4dcf-8aaa-9ea7a2aa8da0}-tooltiptail.png",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\tooltiptail.png"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{a4a08fb9-e246-4279-ad9a-d6f85931e194}-top.png",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\top.png"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{d40baf6a-6e55-4aaf-b136-3d62edbb0795}-top.svg",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\top.svg"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{4ba95f84-40b2-456e-9ee1-7e55e10b4deb}-turbo.svg",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\turbo.svg"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{fdbc0332-3f36-4ccb-8118-7dc622cd6364}-warning.png",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\styles\\images\\warning.png"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{ab15f216-305f-43ad-b082-5d8208b4b119}-standard_skin.zip",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\skin\\standard_skin.zip"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{8bea2049-fdac-4640-b4a8-b06d08f79af9}-DroidSans-Bold.ttf",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\fonts\\DroidSans-Bold.ttf"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{9879050f-ebca-4d03-8d8c-bbbe7c763442}-DroidSans.ttf",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\fonts\\DroidSans.ttf"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{b6258de0-42aa-4624-b2a6-a47b73e4baca}-DroidSansArabic.ttf",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\fonts\\DroidSansArabic.ttf"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{2f99613f-83eb-4650-915c-862eb791eed8}-DroidSansFallback.ttf",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\fonts\\DroidSansFallback.ttf"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{cd8b26ab-8ee0-4b56-bb71-e42e038a0234}-DroidSansHebrew.ttf",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\fonts\\DroidSansHebrew.ttf"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{712e7067-2a53-4a02-8577-7ed4ce238b0e}-DroidSansJapanese.ttf",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\fonts\\DroidSansJapanese.ttf"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{b3cb22a3-b66c-43ae-b9fd-5009d49afed7}-DroidSansMono.ttf",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\fonts\\DroidSansMono.ttf"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{26b97936-a9ea-4d00-a251-c1492379fe6d}-DroidSansThai.ttf",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\fonts\\DroidSansThai.ttf"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{1bc1f5db-29b5-4a82-be3e-868c6150cd9e}-DroidSerif-Bold.ttf",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\fonts\\DroidSerif-Bold.ttf"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{96df2cdd-2934-41e8-bb25-d55223c5e5c0}-DroidSerif-BoldItalic.ttf",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\fonts\\DroidSerif-BoldItalic.ttf"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{534ae94b-01ae-46f0-9ccc-4c3811761238}-DroidSerif-Italic.ttf",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\fonts\\DroidSerif-Italic.ttf"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{8d9363e5-9e4e-491e-bc32-bacce26af203}-DroidSerif-Regular.ttf",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\fonts\\DroidSerif-Regular.ttf"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{9c8e7119-ea79-49be-ab39-156e20e854d7}-a",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\browser\\bream\\a"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{c115b483-9b00-4cba-8e69-15a59dd00231}-data-ri.rsc",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\browser\\bream\\data-ri.rsc"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{9487854a-1fc1-4e4a-afcc-6004718e46d3}-locale-ri.rsc",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\browser\\bream\\locale-ri.rsc"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{602e6512-52c2-4c4b-8a9a-ebcad2fce9ab}-skin-hqvga.rsc",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\browser\\bream\\skin-hqvga.rsc"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{dba47442-9232-4800-aa17-67d0829f6228}-skin-hvga.rsc",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\browser\\bream\\skin-hvga.rsc"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{e13c386d-f10d-4dad-b763-0db69c9c4f47}-skin-qqvga.rsc",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\browser\\bream\\skin-qqvga.rsc"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{06804ede-6c8b-49df-ab70-e0dd7dfd3f06}-skin-qvga.rsc",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\browser\\bream\\skin-qvga.rsc"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{0eef7ff3-4c31-4272-b8f2-d1bd95ef4c53}-skin-svga.rsc",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\browser\\bream\\skin-svga.rsc"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{3cccadc2-2fb1-4ff3-b0f3-190858dca819}-skin-vga.rsc",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\opera\\browser\\bream\\skin-vga.rsc"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{cf66e7c5-7bc8-4bfb-a59c-dfb045a527c0}-Launcher.exe",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\Launcher.exe"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{84255358-5c6d-4fcf-ae19-0bc7183c693c}-LauncherDefault.ini",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\LauncherDefault.ini"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{e2f8126f-1828-4f6d-840c-720d68576e89}-LauncherHelp.html",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\LauncherHelp.html"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{422dd806-278f-4569-91a0-19af27bdb0b1}-unins000.dat",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\unins000.dat"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{ed1c7ffa-916f-4983-a0a3-35de3bed0997}-unins000.exe",
+      "dest": "%ProgramFiles%\\Opera Mobile Emulator\\unins000.exe"
+    },
+    {
+      "local": "C:\\OpenCode\\blocked-sources\\originals\\blocked_pkgs\\opera_pkg\\Installer{CopyFile}\\{7bb57dd0-7731-4993-94f7-ecba6aa1acfc}-hover_Opera Mobile Launcher.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\hover_Opera Mobile Launcher.png"
+    },
+    {
+      "local": "C:\\OpenCode\\OperaMobileLauncher\\bin\\Release\\OperaMobileLauncher.dll",
+      "dest": "%Plugins%\\Windows\\OperaMobileLauncher.dll"
+    },
+    {
+      "local": "C:\\OpenCode\\OperaMobileLauncher\\skin\\Titan\\OperaMobile.xml",
+      "dest": "%Skin%\\Titan\\OperaMobile.xml"
+    }
+  ]
+}
