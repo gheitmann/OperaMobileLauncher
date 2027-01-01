@@ -1,5 +1,13 @@
 # Opera Mobile Launcher 0.4.0.999 for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/OperaMobileLauncher/
+- Original author(s): Dragy
+- Licence: Original upstream source and third-party licenses apply (see the source headers; no standalone licence file in the SVN project).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Port of Opera Mobile Launcher (SourceForge `mp-plugins` SVN `OperaMobileLauncher`, author Dragy) to MediaPortal 1.39 / .NET Framework 4.7.2. The package bundles the original Opera Mobile Emulator files from the upstream 0.3 MPE1 alongside the rebuilt plugin.
 
 ## Status
